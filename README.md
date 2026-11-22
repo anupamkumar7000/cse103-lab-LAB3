@@ -30,5 +30,32 @@ Common commands:
 - `git push` - Upload changes to GitHub
 - `git pull` - Download changes from GitHub
 ## Author
+## Public API and JSON Lab
+
+### Objective
+To interact with public REST APIs using curl, Postman, and jq.
+
+### Tools Used
+- Git Bash
+- curl
+- jq
+- Postman
+- JSONPlaceholder API
+
+### Tasks Performed
+- HTTP GET requests
+- JSON response inspection
+- Extracting JSON fields using jq
+- Filtering JSON data
+- Query parameters in Postman
+- POST, PUT, PATCH, and DELETE requests
+- HTTP status code inspection
+- Saving API responses into JSON files
+
+### API Used
+https://jsonplaceholder.typicode.com/posts
+
+### Result
+Successfully performed API requests, inspected JSON responses, filtered data using jq, and tested REST API methods using Postman.
 
 CSE103 Student
